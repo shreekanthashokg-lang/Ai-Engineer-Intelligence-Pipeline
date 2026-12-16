@@ -79,7 +79,7 @@ while improving repeatability and auditability.
 
 The platform is designed around continuously evolving information streams.
 
-Freshness strategies include:
+FRESHNESS  STRATEGIES INCLUDE: 
 
 Rolling ingestion windows
 Checkpoint-based resumability
@@ -153,7 +153,7 @@ Hiring Activity
 
 THIS CREATES AN INTELLIGENCE GRAPH RATHER THAN ISOLATED DATASETS. 
 
-Examples:
+EXAMPLES :
 
 A startup can be linked to its research origins.
 A paper can be linked to its implementation repository.
