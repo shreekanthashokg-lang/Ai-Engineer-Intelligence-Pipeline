@@ -134,8 +134,7 @@ No schema redesign, extraction rewrites, or orchestration changes are required.
 
 6. INTELLIGENT GRAPH CONSTRUCTION
 
-Raw crawled data is transformed into connected entities:
-
+RAW CRAWLED DATA IS TRANSFORMED INTO CONNECTED ENTITIES: 
 Plain Text
 Research Paper
 │
