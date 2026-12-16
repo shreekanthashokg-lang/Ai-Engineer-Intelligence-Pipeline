@@ -202,10 +202,10 @@ Research Papers
 
 Source:
 
-Plain Text
+PLAIN TEXT
 Official ArXiv API
 
-Extracted fields include:
+EXTRACTED FIELDS INCLUDE:
 
 Title
 Abstract
