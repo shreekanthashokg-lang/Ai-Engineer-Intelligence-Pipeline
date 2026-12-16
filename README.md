@@ -66,7 +66,7 @@ Structured HTML patterns
 
 LLMs are invoked only when deterministic methods fail.
 
-This significantly reduces:
+THIS SIGNIFICANTLY REDUCES:
 
 Cost
 Hallucination risk
