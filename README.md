@@ -28,7 +28,7 @@ Executive Summary
 
 THIS REPOSITORY IMPLEMENTS A FULLY OPERATIONAL INTELLIGENCE PIPELINE CAPABLE OF transforming unstructured web content into a structured, traceable, and continuously updated intelligence graph.
 
-The architecture follows six core design principles:
+THE ARCHITECTURE FOLLOWS SIX CORE DESIGN PRINCIPLES: 
 
 1. Provenance First
 
