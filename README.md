@@ -64,7 +64,7 @@ JSON-LD blocks
 Meta tags
 Structured HTML patterns
 
-LLMs are invoked only when deterministic methods fail.
+LLMs ARE INVOKED ONLY WHEN DETERMINISTIC  methods fail.
 
 THIS SIGNIFICANTLY REDUCES:
 
