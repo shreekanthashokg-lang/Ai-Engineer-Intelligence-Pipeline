@@ -123,7 +123,7 @@ Plain Text
 ↓
 500,000+ records
 
-requires only:
+IT ONLY REQUIRES :
 
 Increasing worker concurrency
 Adding crawler containers
