@@ -184,7 +184,7 @@ https://yc-oss.github.io/api
 
 Public YC-backed company dataset maintained through GitHub Actions.
 
-Data includes:
+DATA COMPLETE INSLCUDES :
 
 Company name
 Description
