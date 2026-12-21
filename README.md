@@ -97,7 +97,7 @@ Real-world ingestion systems fail constantly.
 
 THIS PLATFORM INCLUDES EXPLICIT MITIGATION FOR:
 
-Failure Type	Strategy
+FAILURE TYPE STRATEGY 
 HTTP 429	Exponential backoff + jitter
 HTTP 413	Semantic chunking + token budgeting
 Temporary outages	Circuit breaker
