@@ -91,7 +91,7 @@ Job expiration handling
 
 THE GOAL IS TO MAINTAIN A 24-HOUR-FRESH INTELLIGENCE GRAPH RATHER THAN GENERATE A ONE-TIME-DATASET. 
 
-4. Production Failure Handling
+4. PRODUCTION FAILURE HANDLING 
 
 Real-world ingestion systems fail constantly.
 
